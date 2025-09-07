@@ -1,69 +1,124 @@
-# React + TypeScript + Vite
+# 🚀 ETH Dream Trade
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Uma aplicação moderna de simulação de trading de Ethereum construída com React, TypeScript e Tailwind CSS.
 
-Currently, two official plugins are available:
+![ETH Dream Trade](https://img.shields.io/badge/ETH-Dream%20Trade-blue?style=for-the-badge&logo=ethereum)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Funcionalidades
 
-## Expanding the ESLint configuration
+- 📈 **Gráfico de Preços em Tempo Real** - Visualização interativa dos preços do ETH
+- 💼 **Carteira Virtual** - Gerencie seu portfólio simulado
+- 🔄 **Trading Simulado** - Compre e venda ETH sem riscos reais
+- 📊 **Estatísticas Detalhadas** - Acompanhe seu desempenho
+- 🎨 **Interface Moderna** - Design responsivo e elegante
+- 🌙 **Modo Escuro/Claro** - Tema adaptável
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Tecnologias Utilizadas
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **Frontend**: React 18 + TypeScript
+- **Styling**: Tailwind CSS + shadcn/ui
+- **Gráficos**: Recharts
+- **Roteamento**: React Router DOM
+- **Build Tool**: Vite
+- **Estado**: React Hooks
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+## 🚀 Como Executar
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Pré-requisitos
+
+- Node.js (versão 18 ou superior)
+- npm ou yarn
+
+### Instalação
+
+1. Clone o repositório:
+```bash
+git clone <URL_DO_SEU_REPOSITORIO>
+cd eth-dream-trade
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+2. Instale as dependências:
+```bash
+npm install
 ```
+
+3. Execute o projeto:
+```bash
+npm run dev
+```
+
+4. Abra no navegador:
+```
+http://localhost:5173
+```
+
+## 📁 Estrutura do Projeto
+
+```
+src/
+├── components/          # Componentes reutilizáveis
+│   ├── ui/             # Componentes da UI (shadcn/ui)
+│   ├── Navbar.tsx      # Barra de navegação
+│   ├── PriceChart.tsx  # Gráfico de preços
+│   ├── WalletCard.tsx  # Carteira do usuário
+│   ├── TradeCard.tsx   # Interface de trading
+│   └── StatsCard.tsx   # Estatísticas
+├── pages/              # Páginas da aplicação
+├── hooks/              # Hooks customizados
+├── utils/              # Utilitários e helpers
+└── lib/                # Configurações de bibliotecas
+```
+
+## 🎯 Funcionalidades Principais
+
+### Dashboard de Trading
+- Visualização em tempo real dos preços do ETH
+- Gráficos interativos com dados históricos
+- Interface intuitiva para compra e venda
+
+### Gerenciamento de Carteira
+- Saldo em ETH e USD
+- Histórico de transações
+- Estatísticas de desempenho
+
+### Simulação Realista
+- Preços baseados em dados reais
+- Spread e taxas simuladas
+- Experiência próxima ao trading real
+
+## 🌟 Screenshots
+
+*Adicione screenshots da sua aplicação aqui*
+
+## 🤝 Contribuindo
+
+1. Faça um fork do projeto
+2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
+3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
+4. Push para a branch (`git push origin feature/AmazingFeature`)
+5. Abra um Pull Request
+
+## 📝 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+## 🙏 Agradecimentos
+
+- [shadcn/ui](https://ui.shadcn.com/) pelos componentes UI
+- [Recharts](https://recharts.org/) pelos gráficos
+- [Lucide React](https://lucide.dev/) pelos ícones
+- [Tailwind CSS](https://tailwindcss.com/) pelo sistema de design
+
+---
+
+Desenvolvido com ❤️ usando [Lovable](https://lovable.dev)
+
+## 🔗 Links Úteis
+
+- [Demo ao Vivo](https://seu-projeto.lovable.app)
+- [Documentação](https://docs.lovable.dev)
+- [Reportar Bug](https://github.com/seu-usuario/eth-dream-trade/issues)
+
+---
+
+⭐ Se você gostou deste projeto, não esqueça de dar uma estrela!
